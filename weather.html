@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>今天的天氣</title>
+  <link href="styles.css" rel="stylesheet" type="text/css" />
+  <link href="weather.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+
+<div id="weather-app">
+  <h1>今天的天氣</h1>
+
+  <form id="weather-form">
+    <input id="city-input" type="text" value="台北" aria-label="城市名稱" />
+    <button type="submit">查詢</button>
+  </form>
+
+  <p id="weather-status">正在查詢天氣…</p>
+
+  <div id="weather-result" hidden>
+    <p id="weather-location"></p>
+    <p id="weather-temp"></p>
+    <p id="weather-desc"></p>
+    <p id="weather-range"></p>
+    <p id="weather-wind"></p>
+    <p id="weather-updated"></p>
+  </div>
+
+  <p><a href="index.html">回首頁</a></p>
+</div>
+
+<script src="weather.js"></script>
+</body>
+</html>
